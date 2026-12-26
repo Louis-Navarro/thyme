@@ -10,9 +10,24 @@
 		23B7CC39248B342E2A4D6371 /* Thyme.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Thyme.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		B4BB15D4DDAB4D898A8B60CF /* Exceptions for "Thyme" folder in "Thyme" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Data/.gitkeep,
+				Day/.gitkeep,
+				Tasks/.gitkeep,
+			);
+			target = C373E7C5D05D6CA3F8B17F9C /* Thyme */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		F9F026F741D2F71318713E6F /* Thyme */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				B4BB15D4DDAB4D898A8B60CF /* Exceptions for "Thyme" folder in "Thyme" target */,
+			);
 			path = Thyme;
 			sourceTree = "<group>";
 		};
@@ -43,6 +58,7 @@
 			buildConfigurationList = 357B9FD4A5E1980943743297 /* Build configuration list for PBXNativeTarget "Thyme" */;
 			buildPhases = (
 				C501E90D629342223D9A28F2 /* Sources */,
+				9F0FED59E0C7710CDC5DEB19 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -85,6 +101,16 @@
 			);
 		};
 /* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9F0FED59E0C7710CDC5DEB19 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		C501E90D629342223D9A28F2 /* Sources */ = {
@@ -169,11 +195,11 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 557PVABA98;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = Tyme;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Show your selected calendars and find free time. Thyme never edits calendar events.";
 				INFOPLIST_KEY_NSRemindersFullAccessUsageDescription = "Copy unfinished reminders into Thyme once. Your originals stay in Reminders.";
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -195,11 +221,11 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 557PVABA98;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = Tyme;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Show your selected calendars and find free time. Thyme never edits calendar events.";
 				INFOPLIST_KEY_NSRemindersFullAccessUsageDescription = "Copy unfinished reminders into Thyme once. Your originals stay in Reminders.";
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

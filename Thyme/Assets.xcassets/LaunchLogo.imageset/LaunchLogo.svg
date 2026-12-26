@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="112" viewBox="0 0 100 100" role="img" aria-labelledby="title">
+  <title id="title">Time calendar monogram</title>
+  <rect width="100" height="100" rx="22" fill="#E7ECF0"/>
+  <g fill="none" stroke="#54798B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="22" y="24" width="56" height="55" rx="11"/>
+    <path d="M37 18V31M63 18V31M35 44H65M50 44V66"/>
+  </g>
+</svg>
