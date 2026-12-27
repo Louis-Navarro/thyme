@@ -196,7 +196,7 @@
 				DEVELOPMENT_TEAM = 557PVABA98;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = Tyme;
+				INFOPLIST_KEY_CFBundleDisplayName = Thyme;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Show your selected calendars and find free time. Thyme never edits calendar events.";
 				INFOPLIST_KEY_NSRemindersFullAccessUsageDescription = "Copy unfinished reminders into Thyme once. Your originals stay in Reminders.";
@@ -222,7 +222,7 @@
 				DEVELOPMENT_TEAM = 557PVABA98;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = Tyme;
+				INFOPLIST_KEY_CFBundleDisplayName = Thyme;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Show your selected calendars and find free time. Thyme never edits calendar events.";
 				INFOPLIST_KEY_NSRemindersFullAccessUsageDescription = "Copy unfinished reminders into Thyme once. Your originals stay in Reminders.";
